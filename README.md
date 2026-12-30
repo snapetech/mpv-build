@@ -33,7 +33,7 @@ Record the source commit, component versions, target architecture and build driv
 
 **[Platform builds](guides/platform-builds.md)**
 
-<a id="license"></a><a id="license-1"></a><a id="related-projects"></a>
+<a id="license-1"></a><a id="related-projects"></a>
 
 **[Licensing and provenance](guides/licensing-and-provenance.md)**
 
